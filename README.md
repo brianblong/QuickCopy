@@ -2,7 +2,7 @@
   <img src="assets/quickcopy.png" width="64" height="64" alt="Charcoal overlapping copy outlines">
   <h1>QuickCopy</h1>
   <p>A small Windows dock for the text you reuse.</p>
-  <p><strong>Windows 10 / 11</strong> · <strong>Local storage</strong> · <strong>Private preview</strong></p>
+  <p><strong>Windows 10 / 11</strong> · <strong>Local storage</strong> · <strong>Public preview</strong></p>
   <p><a href="https://github.com/brianblong/QuickCopy/releases/tag/v0.4.1-preview.1">Download the v0.4.1 preview</a> · <a href="#use-it">Use it</a> · <a href="#build-from-source">Build from source</a></p>
   <img src="docs/images/floating-dock.png" width="300" alt="QuickCopy floating dock with saved fictional snippets">
 </div>
@@ -13,7 +13,7 @@ QuickCopy keeps a short list of links, IDs, and other text close at hand. It ope
 
 **[Download QuickCopy.exe — Windows x64 preview](https://github.com/brianblong/QuickCopy/releases/download/v0.4.1-preview.1/QuickCopy.exe)**
 
-The repository and preview are private. Sign in with an account that has access. The executable is unsigned and does not require Python.
+The repository and preview releases are public. The executable is unsigned and does not require Python.
 
 1. Download `QuickCopy.exe` from the [v0.4.1-preview.1 release](https://github.com/brianblong/QuickCopy/releases/tag/v0.4.1-preview.1).
 2. Put it in a permanent folder and open it.
@@ -103,4 +103,4 @@ The 23-test suite uses temporary storage and fictional text. The final Windows r
 | [`CHANGELOG.md`](CHANGELOG.md) | User-visible changes |
 | [`docs/development/`](docs/development/) | Review, workflow, and release handoff records |
 
-The repository remains private while the preview is being refined. Merging and any future public release stay with the owner.
+The repository is public, and the app is still a preview. Merging and releases stay with the owner.

@@ -1,5 +1,7 @@
 # QuickCopy independent review
 
+> Historical record. The repository and its releases are now public; mentions of "private" below are out of date.
+
 ## Result
 
 **Original blocking finding resolved.** The source and rebuilt executable now use eager native Windows `CF_UNICODETEXT` ownership, so copied snippets are no longer dependent on Tk staying alive after QuickCopy exits.

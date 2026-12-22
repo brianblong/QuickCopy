@@ -71,7 +71,7 @@ Each entry gives the decision, the reason, and where it shows up in the code. Th
 ### 14. `build.ps1` reuses an existing `.venv`
 - **Why:** rebuilding failed when the script tried to replace a Python interpreter that tests or another build were still using.
 
-### 15. Private repo, private prereleases with `SHA256SUMS.txt`, and the owner merges
+### 15. Public repo, public prereleases with `SHA256SUMS.txt`, and the owner merges
 - **Why:** the project is a preview still being refined. Each release is checked again after download (size, SHA-256, file version) to confirm the uploaded asset matches the tested build.
 
 ### 16. Lead, then independent reviewer, then GitHub agent

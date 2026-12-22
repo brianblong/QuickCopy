@@ -38,5 +38,5 @@ not checked.
   the strings, plus the README links and changelog.
 
 ## Off limits
-- This repo is public, even though older docs call it private. Use only made-up
+- This repo and its releases are public. Use only made-up
   snippets in tests, screenshots and issues.

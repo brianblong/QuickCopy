@@ -4,7 +4,7 @@ _Last updated: 2026-12-18_
 
 **What it is:** a small Windows desktop dock (Python + Tkinter, one file) that holds snippets of text you reuse. Click a row's button to copy the exact text. Snippets are stored locally as JSON.
 
-**Current version:** `0.4.1-preview.1`, a private GitHub prerelease published 2026-11-10.
+**Current version:** `0.4.1-preview.1`, a public GitHub prerelease published 2026-11-10.
 
 **State:** stable. No review findings are open. All work on `feat/quickcopy-desktop` was merged to `main` in PR #2 (merge commit `64aaad6`, 2026-11-10). The branch and `main` have identical trees. Start any new work on a fresh branch off `main`.
 

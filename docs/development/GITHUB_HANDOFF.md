@@ -1,5 +1,7 @@
 # QuickCopy GitHub handoff
 
+> Historical record. The repository and its releases are now public; mentions of "private" below are out of date.
+
 ## Final 0.4.1 packaged drag preview
 
 The final reviewed build adds reliable Windows packaged dragging to the charcoal floating dock. Hovering a snippet shows a gray highlight; clicking selects it; holding and dragging its text reorders it. A thin insertion line marks the destination, edge holding scrolls the list, and release saves the order. Escape and outside drops cancel. Fast click-then-drag does not open the editor. Add, exact copy, edit, confirmed delete, keyboard access, local persistence, and single-instance focus/restore remain supported.

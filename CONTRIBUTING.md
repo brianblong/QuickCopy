@@ -1,6 +1,6 @@
 # Contributing to QuickCopy
 
-QuickCopy is a private Windows preview. Keep changes focused and readable. The current feature set is a small local dock for adding, viewing, copying, editing, and deleting snippets.
+QuickCopy is a public Windows preview. Keep changes focused and readable. The current feature set is a small local dock for adding, viewing, copying, editing, and deleting snippets.
 
 ## Working on a change
 

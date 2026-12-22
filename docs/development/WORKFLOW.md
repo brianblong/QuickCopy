@@ -1,5 +1,7 @@
 # Plan and handoffs
 
+> Historical record. The repository and its releases are now public; mentions of "private" below are out of date.
+
 ## Packaged drag release — 0.4.1-preview.1
 
 The owner reported that the earlier packaged build did not drag. The lead fixed the Windows press/release path when no intermediate `B1-Motion` event arrives, while retaining the six-pixel threshold, temporary insertion line, edge autoscroll, release-only atomic saving, and Escape/outside-drop cancellation. Hover and click selection use gray row states; fast click-then-drag does not open the editor. Copy buttons remain independent, double-click editing stays available, and Alt+Up/Down offers a keyboard alternative.

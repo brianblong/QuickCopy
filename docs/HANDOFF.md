@@ -86,7 +86,7 @@ python3 -m py_compile quickcopy.py tests/test_quickcopy.py
 
 - The `.exe` **must be built on Windows**. PyInstaller doesn't cross-compile, and `build.ps1` uses Windows paths (`.venv\Scripts`) and the Windows `;` separator for `--add-data`.
 - On a Linux VM, the practical options are a Windows machine or VM, or GitHub Actions. CI already runs `build.ps1` on `windows-latest` but **doesn't upload the exe as an artifact yet** (see next steps).
-- Releases so far were built locally and published by hand as **private prereleases**. Each one has `QuickCopy.exe` and `SHA256SUMS.txt`. To release:
+- Releases so far were built locally and published by hand as **public prereleases**. Each one has `QuickCopy.exe` and `SHA256SUMS.txt`. To release:
   1. Bump `assets/version-info.txt` (both the tuples and the strings).
   2. Update the README links and CHANGELOG.
   3. Build the exe and record its size and SHA-256.
@@ -116,7 +116,7 @@ python3 -m py_compile quickcopy.py tests/test_quickcopy.py
 ## Current state
 
 - `main` = `feat/quickcopy-desktop` = released `0.4.1-preview.1`, with CI green (runs 42769609686 and 42769616720 on 2026-11-10).
-- The repository is **private**, and releases are private prereleases (v0.2.0 through v0.4.1). The owner handles merging and any visibility change.
+- The repository is **public**, and releases are public prereleases (v0.2.0 through v0.4.1). The owner handles merging and any visibility change.
 - `.test-data/` exists only on the old Windows machine and is git-ignored. It holds review fixtures, repro scripts, old exe backups and a local Tcl copy. Nothing in it is needed to continue. Don't copy any personal `snippets.json` to the new setup.
 
 ## Known bugs and limitations
