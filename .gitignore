@@ -7,3 +7,16 @@ dist/
 snippets.json
 snippets.tmp
 .test-data/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+secrets.*
+credentials*.json
+.claude/settings.local.json
